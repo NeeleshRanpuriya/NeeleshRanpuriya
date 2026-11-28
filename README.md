@@ -21,12 +21,6 @@ I enjoy learning new technologies, exploring AI concepts, and building projects 
 
 ### Projects
 
-**AgentGov AI**
-
-A multi-agent AI governance platform for research, analysis, policy checks, and human approval.
-
-[GitHub](https://github.com/NeeleshRanpuriya/agentgov-ai-starter)
-
 **GeoIndia Dashboard**
 
 An interactive dashboard for exploring India's census and demographic data.
@@ -56,6 +50,12 @@ An AI-powered system for detecting toxicity, sentiment, and harmful content in c
 A machine learning project that identifies fake news using NLP and text classification.
 
 [GitHub](https://github.com/NeeleshRanpuriya/Fake-news-detection)
+
+**AgentGov AI**
+
+A multi-agent AI governance platform for research, analysis, policy checks, and human approval.
+
+[GitHub](https://github.com/NeeleshRanpuriya/agentgov-ai-starter)
 
 ---
 
