@@ -33,6 +33,12 @@ An interactive platform for learning neural networks and deep learning concepts.
 
 [Live Demo](https://deep-learning-virtual-lab.vercel.app/) · [GitHub](https://github.com/NeeleshRanpuriya/Deep-Learning-Virtual-Lab)
 
+**Fake News Detection**
+
+A machine learning project that identifies fake news using NLP and text classification.
+
+[GitHub](https://github.com/NeeleshRanpuriya/Fake-news-detection)
+
 **StartupScope**
 
 A dashboard for analyzing startup funding, investors, sectors, and investment trends.
@@ -45,17 +51,34 @@ An AI-powered system for detecting toxicity, sentiment, and harmful content in c
 
 [GitHub](https://github.com/NeeleshRanpuriya/Advanced-AI-Chat-Moderation-Toxicity-Detection-Engine)
 
-**Fake News Detection**
-
-A machine learning project that identifies fake news using NLP and text classification.
-
-[GitHub](https://github.com/NeeleshRanpuriya/Fake-news-detection)
-
 **AgentGov AI**
 
 A multi-agent AI governance platform for research, analysis, policy checks, and human approval.
 
 [GitHub](https://github.com/NeeleshRanpuriya/agentgov-ai-starter)
+
+
+---
+
+### Learning 
+
+**Data Structures**
+
+Learning data structures and algorithms through coding and practical implementations.
+
+[GitHub](https://github.com/NeeleshRanpuriya/Data-Structures)
+
+**Data Science Series**
+
+Learning Python, NumPy, Pandas, data analysis, visualization, and machine learning.
+
+[GitHub](https://github.com/NeeleshRanpuriya/Data-Science-Series)
+
+**Website Development Series**
+
+Learning web development using HTML, CSS, JavaScript, and frontend technologies.
+
+[GitHub](https://github.com/NeeleshRanpuriya/Website-Devlopment-Series)
 
 ---
 
